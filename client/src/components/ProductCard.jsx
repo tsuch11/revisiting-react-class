@@ -5,7 +5,7 @@ function ProductCard(props) {
     <div className="bg-white p-4 shadow-md">
       <img
         src={props.imgSrc}
-        alt="The Lorem Ipsum for photos."
+        alt={props.productName}
         className="w-full mb-2"
       />
       <h3 className="text-lg font-semibold mb-1">{props.productName}</h3>
