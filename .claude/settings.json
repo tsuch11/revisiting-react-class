@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(git -C \"D:\\\\aMy-Learning\\\\revisiting-react-class\" branch mission-1 bcf9a56)",
+      "PowerShell(git -C \"D:\\\\aMy-Learning\\\\revisiting-react-class\" branch mission-2 215d047)",
+      "PowerShell(git -C \"D:\\\\aMy-Learning\\\\revisiting-react-class\" branch mission-3 f97ba07)",
+      "PowerShell(git -C \"D:\\\\aMy-Learning\\\\revisiting-react-class\" checkout -b mission-0)"
+    ]
+  }
+}
